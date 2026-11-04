@@ -3,42 +3,212 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ChessMasters.pro | Asset Management</title>
+    <title>ChessMasters.pro | Premium Digital Asset</title>
     <style>
+        :root {
+            --bg-color: #0d0f12;
+            --surface-color: #161a22;
+            --text-primary: #ffffff;
+            --text-secondary: #94a3b8;
+            --accent-gold: #d4af37;
+            --accent-muted: #aa8c2c;
+            --border-color: #242b35;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
         body {
-            background-color: #0b0c10;
-            color: #c5c6c7;
-            font-family: 'Times New Roman', Times, serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            padding: 40px 20px;
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
-            margin: 0;
-            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .portfolio-card {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            max-width: 680px;
+            width: 100%;
+            padding: 48px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--accent-gold);
+            font-weight: 600;
+            margin-bottom: 12px;
+            display: inline-block;
+        }
+
+        h1 {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            color: var(--text-primary);
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            font-style: italic;
+        }
+
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--border-color), transparent);
+            margin: 32px 0;
+        }
+
+        .proposition {
+            font-size: 1.15rem;
+            color: #e2e8f0;
+            text-align: center;
+            margin-bottom: 32px;
+            line-height: 1.8;
+        }
+
+        .use-cases {
+            margin-bottom: 40px;
+        }
+
+        .use-cases h3 {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
             text-align: center;
         }
-        .container {
-            max-width: 600px;
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
         }
-        h1 {
-            color: #ffffff;
-            font-size: 2.5rem;
-            letter-spacing: 2px;
+
+        .grid-item {
+            background-color: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            padding: 14px 20px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+        }
+
+        .grid-item strong {
+            color: var(--text-primary);
+            display: block;
+            margin-bottom: 2px;
+            font-weight: 500;
+        }
+
+        .cta-section {
+            background: linear-gradient(180deg, rgba(212, 175, 55, 0.05) 0%, transparent 100%);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            border-radius: 8px;
+            padding: 32px;
+            text-align: center;
+        }
+
+        .price-tag {
+            font-size: 2rem;
+            color: var(--accent-gold);
+            font-family: 'Times New Roman', Times, serif;
+            margin-bottom: 8px;
+        }
+
+        .price-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-secondary);
             margin-bottom: 20px;
-            font-weight: 400;
         }
-        p {
-            font-size: 1.1rem;
-            line-height: 1.8;
-            color: #86c232; /* Subtle corporate premium green accent */
-            font-style: italic;
+
+        .btn-acquire {
+            display: inline-block;
+            background-color: var(--accent-gold);
+            color: #000000;
+            text-decoration: none;
+            padding: 14px 36px;
+            font-weight: 600;
+            border-radius: 4px;
+            letter-spacing: 0.5px;
+            transition: background-color 0.2s ease;
+            margin-bottom: 16px;
+        }
+
+        .btn-acquire:hover {
+            background-color: var(--accent-muted);
+        }
+
+        .footnote {
+            font-size: 0.8rem;
+            color: #64748b;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 600px) {
+            .portfolio-card { padding: 24px; }
+            h1 { font-size: 2.2rem; }
+            .grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>CHESSMASTERS.PRO</h1>
-        <p>This premium digital asset is currently reserved. For corporate acquisition inquiries, strategic partnerships, or verified institutional offers, please contact the portfolio administrator at: ideagigs@gmail.com.</p>
+
+    <div class="portfolio-card">
+        <header>
+            <span class="tag">Premium Digital Asset</span>
+            <h1>ChessMasters.pro</h1>
+            <p class="subtitle">A Professional Identity for the World of Chess</p>
+        </header>
+
+        <div class="divider"></div>
+
+        <p class="proposition">
+            This distinctive domain is positioned for elite chess academies, professional coaching platforms, digital masterclasses, or technology-focused chess ventures looking to anchor immediate industry authority.
+        </p>
+
+        <div class="use-cases">
+            <h3>Strategic Applications</h3>
+            <div class="grid">
+                <div class="grid-item"><strong>Professional Education</strong> Coaching &amp; Training Portals</div>
+                <div class="grid-item"><strong>Online Academies</strong> Structured Curriculums &amp; Schools</div>
+                <div class="grid-item"><strong>Digital Infrastructure</strong> Courses, Libraries &amp; Products</div>
+                <div class="grid-item"><strong>Community Hubs</strong> Tournaments, Networks &amp; Events</div>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <div class="price-tag">USD $1,399</div>
+            <div class="price-label">Reference Acquisition Valuation</div>
+            <a href="mailto:ideagigs@://gmail.com Inquiry: ChessMasters.pro" class="btn-acquire">Initiate Acquisition Inquiry</a>
+            <p class="footnote">
+                To confirm asset availability, request the comprehensive documentation portfolio, or negotiate escrowed transfer procedures, contact the administrative manager directly at <strong>ideagigs@gmail.com</strong>.
+            </p>
+        </div>
     </div>
+
 </body>
 </html>
